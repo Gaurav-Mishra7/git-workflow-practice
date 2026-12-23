@@ -1,8 +1,10 @@
 GIT WORKFLOW DEMONSTRATION
 
 Main Branch: main
+Feature Branch: feature/documentation
 
-This file demonstrates independent development
-in the main branch.
+The main branch contains its independent documentation.
+The feature branch introduces additional documentation.
 
-The main branch contains its own documentation.
+Both changes have been reviewed and combined
+to demonstrate successful merge conflict resolution.
