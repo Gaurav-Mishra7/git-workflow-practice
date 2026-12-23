@@ -1,9 +1,8 @@
 GIT WORKFLOW DEMONSTRATION
 
-Default Branch: main
+Feature Branch: feature/documentation
 
-This file demonstrates:
-1. Independent branch changes.
-2. Commit history.
-3. Merge conflict generation.
-4. Conflict resolution.
+This file demonstrates independent feature development.
+
+The feature branch introduces additional documentation
+to improve the project workflow.
