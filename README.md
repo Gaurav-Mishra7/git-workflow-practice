@@ -104,7 +104,3 @@ This exercise provides practical experience with Git version control and collabo
 
 
 
-\*\*Author:\*\* Gaurav Mishra  
-
-\*\*Institution:\*\* SRM University-AP
-
