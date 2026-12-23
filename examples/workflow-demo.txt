@@ -1,0 +1,9 @@
+GIT WORKFLOW DEMONSTRATION
+
+Default Branch: main
+
+This file demonstrates:
+1. Independent branch changes.
+2. Commit history.
+3. Merge conflict generation.
+4. Conflict resolution.
